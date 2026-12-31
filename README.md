@@ -1,4 +1,4 @@
-# Microsoft-Power-Bi-Project
+<img width="1480" height="858" alt="image" src="https://github.com/user-attachments/assets/4c54906b-f37f-4136-9762-5d51eeac47d6" /># Microsoft-Power-Bi-Project
 # 📊 E-Commerce Business Performance Dashboard | Power BI (2011–2014)
 
 ## 📌 Project Overview
@@ -114,16 +114,10 @@ The dashboard provides an overview of key business metrics and helps identify sa
 ## 📷 6. Dashboard Preview
 
 ### Overall Performance Dashboard
-![Overall Performance Dashboard](Screenshots/overall-performance.png)
+## Sales Trends & Performance Analysis  |
+## Business Profitability Insights      |
 
-### Sales Analysis Dashboard
-![Sales Analysis Dashboard](Screenshots/sales-analysis.png)
 
-### Profitability Analysis Dashboard
-![Profitability Analysis Dashboard](Screenshots/profitability-analysis.png)
-
-### Yearly Performance Dashboard
-![Yearly Performance Dashboard](Screenshots/yearly-performance.png)
 
 ## 💡 7. Key Learnings
 
