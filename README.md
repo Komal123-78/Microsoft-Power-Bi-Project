@@ -1,4 +1,4 @@
-<img width="1480" height="858" alt="image" src="https://github.com/user-attachments/assets/4c54906b-f37f-4136-9762-5d51eeac47d6" /># Microsoft-Power-Bi-Project
+ # Microsoft-Power-Bi-Project
 # 📊 E-Commerce Business Performance Dashboard | Power BI (2011–2014)
 
 ## 📌 Project Overview
